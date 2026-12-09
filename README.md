@@ -8,3 +8,13 @@ Every day on campus, students misplace personal items such as university IDs, ke
 - **Cloud AI Image Tagging (e.g., Amazon Rekognition / Cloud Vision):** Automatically analyzes uploaded photos to generate searchable labels (e.g., "keys", "black backpack", "student ID", "water bottle") without manual typing.
 - **Serverless Search & Notification:** Owners filter items by category, date, or campus building and receive an instant alert when a matching item is posted.
 - **Automated Archiving:** Cloud lifecycle rules automatically archive claimed or older posts to keep the board clean and low-cost.
+
+## Target Users
+- Students who lose or find items on campus
+- Campus security staff who receive and hand over found items
+- Faculty who may lose or find items in classrooms and offices
+
+## Key Benefits
+- **Faster recovery:** AI tags (such as "keys" or "charger") make items easy to search and match with owners.
+- **Centralized hub:** One cloud board replaces scattered chat groups and desk visits.
+- **Low maintenance:** Cloud storage and AI tagging are managed services, so the campus needs little manual upkeep.
