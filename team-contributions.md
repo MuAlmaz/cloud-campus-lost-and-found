@@ -2,10 +2,10 @@
 
 ## Team Members
 
-| Full Name | GitHub Username |
-|---|---|
-| Mohamed Ahmed Almaz | MuAlmaz |
-| Mark Mina Sidhom Farid | mark-mina |
+| Full Name | Seat Number | GitHub Username |
+|---|---|---|
+| Mohamed Ahmed Almaz | 57879 | MuAlmaz |
+| Mark Mina Sidhom Farid | 29671 | mark-mina |
 
 ## Contributions
 
